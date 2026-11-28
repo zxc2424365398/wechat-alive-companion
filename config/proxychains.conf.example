@@ -1,0 +1,13 @@
+# proxychains 配置模板
+# 复制到 ~/.proxychains/proxychains.conf 后使用
+strict_chain
+proxy_dns
+remote_dns_subnet 224
+tcp_read_time_out 15000
+tcp_connect_time_out 8000
+localnet 127.0.0.0/255.0.0.0
+quiet_mode
+
+[ProxyList]
+# 本地 sing-box 的 SOCKS 入口
+socks5 127.0.0.1 7891

@@ -1,0 +1,13 @@
+# 真实配置文件（填好值的那份）一律不提交
+sing-box.json
+proxychains.conf
+persona.md
+memory.md
+state.md
+context.md
+*.key
+*.pem
+id_ed25519
+id_rsa
+*.log
+*.png
